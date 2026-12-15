@@ -4,6 +4,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/lazina-25/leetcode-questions-code/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0344-reverse-string) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
@@ -14,6 +15,7 @@
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/lazina-25/leetcode-questions-code/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
 ## Sorting
