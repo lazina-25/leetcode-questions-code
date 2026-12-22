@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0344-reverse-string) |
 ## Array
 |  |
@@ -37,4 +38,13 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
