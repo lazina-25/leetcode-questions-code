@@ -21,6 +21,7 @@
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/lazina-25/leetcode-questions-code/tree/master/0066-plus-one) |
 | [0283-move-zeroes](https://github.com/lazina-25/leetcode-questions-code/tree/master/0283-move-zeroes) |
+| [0540-single-element-in-a-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
 | [1470-shuffle-the-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/1470-shuffle-the-array) |
 ## Sorting
@@ -52,4 +53,5 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
+| [0540-single-element-in-a-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0540-single-element-in-a-sorted-array) |
 <!---LeetCode Topics End-->
