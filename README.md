@@ -14,6 +14,7 @@
 | [0020-valid-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
 | ------- |
@@ -32,6 +33,7 @@
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/lazina-25/leetcode-questions-code/tree/master/0066-plus-one) |
+| [1903-largest-odd-number-in-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
 | ------- |
@@ -54,4 +56,8 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0540-single-element-in-a-sorted-array) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
