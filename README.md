@@ -11,6 +11,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/lazina-25/leetcode-questions-code/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0344-reverse-string) |
@@ -18,6 +19,7 @@
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/lazina-25/leetcode-questions-code/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/lazina-25/leetcode-questions-code/tree/master/0066-plus-one) |
@@ -60,4 +62,8 @@
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/lazina-25/leetcode-questions-code/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
