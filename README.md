@@ -14,6 +14,7 @@
 | [0014-longest-common-prefix](https://github.com/lazina-25/leetcode-questions-code/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
+| [0205-isomorphic-strings](https://github.com/lazina-25/leetcode-questions-code/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/1903-largest-odd-number-in-string) |
 ## Array
@@ -66,4 +67,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lazina-25/leetcode-questions-code/tree/master/0014-longest-common-prefix) |
+## Hash Table
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/lazina-25/leetcode-questions-code/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
