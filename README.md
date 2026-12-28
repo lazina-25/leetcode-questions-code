@@ -15,6 +15,7 @@
 | [0020-valid-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/lazina-25/leetcode-questions-code/tree/master/0022-generate-parentheses) |
 | [0205-isomorphic-strings](https://github.com/lazina-25/leetcode-questions-code/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/lazina-25/leetcode-questions-code/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/1903-largest-odd-number-in-string) |
@@ -32,6 +33,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/lazina-25/leetcode-questions-code/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
 ## Math
 |  |
@@ -72,6 +74,7 @@
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/lazina-25/leetcode-questions-code/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/lazina-25/leetcode-questions-code/tree/master/0242-valid-anagram) |
 ## String Matching
 |  |
 | ------- |
