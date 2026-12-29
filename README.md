@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/lazina-25/leetcode-questions-code/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0344-reverse-string) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
@@ -26,6 +27,7 @@
 | [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/lazina-25/leetcode-questions-code/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/lazina-25/leetcode-questions-code/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
@@ -33,6 +35,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/lazina-25/leetcode-questions-code/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
 ## Math
