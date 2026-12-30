@@ -23,6 +23,7 @@
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/lazina-25/leetcode-questions-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/lazina-25/leetcode-questions-code/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
@@ -63,6 +64,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/lazina-25/leetcode-questions-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0540-single-element-in-a-sorted-array) |
 ## Greedy
@@ -82,4 +84,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0796-rotate-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/lazina-25/leetcode-questions-code/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
