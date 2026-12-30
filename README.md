@@ -29,6 +29,7 @@
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/lazina-25/leetcode-questions-code/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/lazina-25/leetcode-questions-code/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/lazina-25/leetcode-questions-code/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
@@ -37,6 +38,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/lazina-25/leetcode-questions-code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lazina-25/leetcode-questions-code/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/lazina-25/leetcode-questions-code/tree/master/0905-sort-array-by-parity) |
 ## Math
@@ -79,6 +81,7 @@
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/lazina-25/leetcode-questions-code/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/lazina-25/leetcode-questions-code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lazina-25/leetcode-questions-code/tree/master/0242-valid-anagram) |
 ## String Matching
 |  |
