@@ -4,6 +4,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/lazina-25/leetcode-questions-code/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/lazina-25/leetcode-questions-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0088-merge-sorted-array) |
@@ -27,6 +28,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/lazina-25/leetcode-questions-code/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/lazina-25/leetcode-questions-code/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/lazina-25/leetcode-questions-code/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/lazina-25/leetcode-questions-code/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/lazina-25/leetcode-questions-code/tree/master/0066-plus-one) |
@@ -41,6 +43,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/lazina-25/leetcode-questions-code/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/lazina-25/leetcode-questions-code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/lazina-25/leetcode-questions-code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/lazina-25/leetcode-questions-code/tree/master/0217-contains-duplicate) |
